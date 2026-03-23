@@ -1,3 +1,4 @@
+//TEST
 public class Book {
     private final String title;
     private final Author author;

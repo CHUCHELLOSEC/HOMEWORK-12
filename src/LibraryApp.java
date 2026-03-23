@@ -12,7 +12,7 @@ public class LibraryApp {
 
         book1.setYear(1955);
 
-        System.out.println("\nПосле изменения года публикации первой книги:");
+        System.out.println("\nПосле изменения года публикации первой книги.:");
         System.out.println(book1);
         System.out.println(book2);
     }
