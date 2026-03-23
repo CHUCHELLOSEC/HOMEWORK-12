@@ -30,4 +30,4 @@ bin/
 .DS_Store
 .idea
 Home work 12.iml
-*.out
+.out
